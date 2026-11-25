@@ -39,6 +39,12 @@ nix run .#omedit -- model.mo
 ./result/bin/OMEdit
 ```
 
+The `omc`, `OMEdit`, `OMShell`, `OMShell-terminal` and `OMNotebook`
+executables are wrapped with GCC, g++, gfortran, make, binutils, pkg-config and
+the runtime library paths. This is required because the GUI clients embed the
+compiler and build simulations in-process. Simulate from OMEdit or OMShell the
+same way as from `omc`.
+
 You do not need to initialize the git submodules for `nix build` or `nix run`.
 The flake pins them as flake inputs. `nix develop` does need them, because it
 builds from the working tree.
@@ -75,6 +81,10 @@ and want OMEdit's bundled language server.
 
 The development shell uses ccache by default. To disable it, add
 `-DOM_USE_CCACHE=OFF` to the CMake command.
+
+The in-tree install under `build_cmake/install_cmake` is not wrapped. Run its
+binaries inside `nix develop`, where the compiler and library paths are set,
+or use `nix run`/`nix build` for a self-contained install.
 
 ## Run a simulation
 

@@ -133,10 +133,34 @@
             url = "https://mumps-solver.org/MUMPS_5.8.1.tar.gz";
             hash = "sha256-6RttzZNZejTA1DO4Ys8wODXh6gXxKvBzsGwy9lLz7dg=";
           };
+          simulationLibs = runtimeLibs pkgs ++ [ pkgs.gfortran.cc.lib ];
+          simulationPath = lib.makeBinPath (
+            with pkgs;
+            [
+              stdenv.cc
+              gfortran
+              binutils
+              gnumake
+              pkg-config
+              coreutils
+              findutils
+              diffutils
+              gnused
+              gnugrep
+              gawk
+              gnutar
+              gzip
+              which
+              bash
+            ]
+          );
+          simulationLibPath = lib.makeLibraryPath simulationLibs;
+          simulationPkgConfigPath = lib.makeSearchPath "lib/pkgconfig" simulationLibs;
+          simulationLdFlags = lib.concatMapStringsSep " " (p: "-L${lib.getLib p}/lib") simulationLibs;
         in
         pkgs.stdenv.mkDerivation {
           pname = "openmodelica";
-          version = "unstable-${self.shortRev or "dirty"}";
+          version = "unstable";
 
           src = self;
 
@@ -213,22 +237,24 @@
           enableParallelBuilding = true;
           doCheck = false;
 
-          # Generated simulation code needs a compiler and the libraries omc
-          # links against, also when omc is run outside of a nix shell.
-          postFixup = ''
-            wrapProgram $out/bin/omc \
-              --prefix PATH : ${
-                lib.makeBinPath (
-                  with pkgs;
-                  [
-                    stdenv.cc
-                    binutils
-                    gnumake
-                  ]
-                )
-              } \
-              --prefix LIBRARY_PATH : ${lib.makeLibraryPath (runtimeLibs pkgs)} \
-              --prefix LD_LIBRARY_PATH : ${lib.makeLibraryPath (runtimeLibs pkgs)}
+          # OMEdit, OMShell and OMNotebook link the compiler and build the
+          # simulation in-process, so they need the toolchain in their own
+          # environment, not only omc. Run after wrapQtAppsHook so the Qt
+          # wrapper keeps its plugin paths.
+          preFixup = ''
+            wrapSimulationEnv() {
+              for prog in omc OMEdit OMShell OMShell-terminal OMNotebook OMPlot; do
+                if [ -x "$out/bin/$prog" ]; then
+                  wrapProgram "$out/bin/$prog" \
+                    --prefix PATH : ${simulationPath} \
+                    --prefix LIBRARY_PATH : ${simulationLibPath} \
+                    --prefix LD_LIBRARY_PATH : ${simulationLibPath} \
+                    --prefix PKG_CONFIG_PATH : ${simulationPkgConfigPath} \
+                    --prefix NIX_LDFLAGS " " "${simulationLdFlags}"
+                fi
+              done
+            }
+            postFixupHooks+=(wrapSimulationEnv)
           '';
 
           meta = {
