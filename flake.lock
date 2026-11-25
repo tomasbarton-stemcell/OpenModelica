@@ -1,0 +1,225 @@
+{
+  "nodes": {
+    "bomc": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1790265711,
+        "narHash": "sha256-Oy4N6lmP3LJ+9EByn7v3dwQtpejvjrBEcuzZqgz/Grk=",
+        "owner": "OpenModelica",
+        "repo": "OMBootstrapping",
+        "rev": "d9c3f36de77dc016f433875ef5614efbe765cc83",
+        "type": "github"
+      },
+      "original": {
+        "owner": "OpenModelica",
+        "repo": "OMBootstrapping",
+        "rev": "d9c3f36de77dc016f433875ef5614efbe765cc83",
+        "type": "github"
+      }
+    },
+    "colpack": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1790257939,
+        "narHash": "sha256-Fc8qlX8NLOjroDDsEf8vvghsMfiL9Kuz1Ns+IL2Naps=",
+        "owner": "OpenModelica",
+        "repo": "ColPack",
+        "rev": "9aae69537d8364181e6417cfccbf21bc3a6295fe",
+        "type": "github"
+      },
+      "original": {
+        "owner": "OpenModelica",
+        "repo": "ColPack",
+        "rev": "9aae69537d8364181e6417cfccbf21bc3a6295fe",
+        "type": "github"
+      }
+    },
+    "crmlDiagram": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1792066055,
+        "narHash": "sha256-8rD+BpyAhDheyBFAZIKzFIwoVbKo5zEhXNMCWKXAj3U=",
+        "owner": "OpenModelica",
+        "repo": "CRML-diagram",
+        "rev": "c37665ed5f58a03020e3106808df0d52585cb03b",
+        "type": "github"
+      },
+      "original": {
+        "owner": "OpenModelica",
+        "repo": "CRML-diagram",
+        "rev": "c37665ed5f58a03020e3106808df0d52585cb03b",
+        "type": "github"
+      }
+    },
+    "fmilibrary": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1790240897,
+        "narHash": "sha256-GFSIgH8Q7p+VisL4hod1gXBcUjXJwPduiJKY0L6qHpo=",
+        "owner": "OpenModelica",
+        "repo": "fmi-library",
+        "rev": "83a79653347c5c2602f586e45dd1c380205323ad",
+        "type": "github"
+      },
+      "original": {
+        "owner": "OpenModelica",
+        "repo": "fmi-library",
+        "rev": "83a79653347c5c2602f586e45dd1c380205323ad",
+        "type": "github"
+      }
+    },
+    "ipopt": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1753868281,
+        "narHash": "sha256-85fUBMwQtG+RWQYk9YzdZYK3CYcDKgWroo4blhVWBzE=",
+        "owner": "coin-or",
+        "repo": "Ipopt",
+        "rev": "2695946fa79d2e84f3034e065e788933a81466eb",
+        "type": "github"
+      },
+      "original": {
+        "owner": "coin-or",
+        "repo": "Ipopt",
+        "rev": "2695946fa79d2e84f3034e065e788933a81466eb",
+        "type": "github"
+      }
+    },
+    "moo": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1767965467,
+        "narHash": "sha256-Mbhh+jaadhTDdbv85uq9jPmzTVk7vpJwiMc9CqHftAc=",
+        "owner": "AMIT-HSBI",
+        "repo": "MOO",
+        "rev": "55f700d0f09f1b04856ace7d5bfd95c2a7086083",
+        "type": "github"
+      },
+      "original": {
+        "owner": "AMIT-HSBI",
+        "repo": "MOO",
+        "rev": "55f700d0f09f1b04856ace7d5bfd95c2a7086083",
+        "type": "github"
+      }
+    },
+    "mooFmt": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1754752455,
+        "narHash": "sha256-F6TeRfQuWKci0I4dcftZr7D1oL1m4qOi8iZC3KFuLfc=",
+        "owner": "fmtlib",
+        "repo": "fmt",
+        "rev": "0d145936ece2ccebb98a3a39ae04a5c81d24bc99",
+        "type": "github"
+      },
+      "original": {
+        "owner": "fmtlib",
+        "repo": "fmt",
+        "rev": "0d145936ece2ccebb98a3a39ae04a5c81d24bc99",
+        "type": "github"
+      }
+    },
+    "mooIpopt": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1759913956,
+        "narHash": "sha256-Kx9cm6LkpL9MrZ9pXC+7VXrE+HUooXPHRRgFsYYdXZ8=",
+        "owner": "linuslangenkamp",
+        "repo": "Ipopt.cmake",
+        "rev": "13f9b51bfcd76af0d217055bb5ae77a06b7f76ae",
+        "type": "github"
+      },
+      "original": {
+        "owner": "linuslangenkamp",
+        "repo": "Ipopt.cmake",
+        "rev": "13f9b51bfcd76af0d217055bb5ae77a06b7f76ae",
+        "type": "github"
+      }
+    },
+    "nixpkgs": {
+      "locked": {
+        "lastModified": 1795234589,
+        "narHash": "sha256-f/VVvxf5RsQgWVhUtefoca5ktVg0DA2bnkMOcmSnozo=",
+        "owner": "NixOS",
+        "repo": "nixpkgs",
+        "rev": "2786a2a72088ecf32aea5b3ec52099e6a7cff78f",
+        "type": "github"
+      },
+      "original": {
+        "owner": "NixOS",
+        "ref": "nixos-unstable",
+        "repo": "nixpkgs",
+        "type": "github"
+      }
+    },
+    "root": {
+      "inputs": {
+        "bomc": "bomc",
+        "colpack": "colpack",
+        "crmlDiagram": "crmlDiagram",
+        "fmilibrary": "fmilibrary",
+        "ipopt": "ipopt",
+        "moo": "moo",
+        "mooFmt": "mooFmt",
+        "mooIpopt": "mooIpopt",
+        "nixpkgs": "nixpkgs",
+        "suitesparse": "suitesparse",
+        "sundials": "sundials",
+        "thirdParty": "thirdParty"
+      }
+    },
+    "suitesparse": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1770747951,
+        "narHash": "sha256-reR23aBs3rdNdDYpjuN6XbAmrBZ1euFsKreBdPI//gI=",
+        "owner": "DrTimothyAldenDavis",
+        "repo": "SuiteSparse",
+        "rev": "42151688813c45846a597edcb601435a0e38f3dd",
+        "type": "github"
+      },
+      "original": {
+        "owner": "DrTimothyAldenDavis",
+        "repo": "SuiteSparse",
+        "rev": "42151688813c45846a597edcb601435a0e38f3dd",
+        "type": "github"
+      }
+    },
+    "sundials": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1782408148,
+        "narHash": "sha256-TW5LoDEU4y1xSawJsEn5/CoaeiikB6kQQ4xKnON6M0I=",
+        "owner": "llnl",
+        "repo": "sundials",
+        "rev": "aedc088437064dd55b35c000145f7f5db6ee49e3",
+        "type": "github"
+      },
+      "original": {
+        "owner": "llnl",
+        "repo": "sundials",
+        "rev": "aedc088437064dd55b35c000145f7f5db6ee49e3",
+        "type": "github"
+      }
+    },
+    "thirdParty": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1793711274,
+        "narHash": "sha256-oLEOsD+SLg6zzN7sGG33VddroB0LYnWkezZq5+SLpjA=",
+        "owner": "OpenModelica",
+        "repo": "OMCompiler-3rdParty",
+        "rev": "9f2ffadc22c8420315b65ce28a66b0114d7797d4",
+        "type": "github"
+      },
+      "original": {
+        "owner": "OpenModelica",
+        "repo": "OMCompiler-3rdParty",
+        "rev": "9f2ffadc22c8420315b65ce28a66b0114d7797d4",
+        "type": "github"
+      }
+    }
+  },
+  "root": "root",
+  "version": 7
+}
