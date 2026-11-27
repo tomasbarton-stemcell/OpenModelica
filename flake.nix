@@ -64,6 +64,7 @@
           qtdeclarative
           qtquick3d
           qtwebengine
+          qthttpserver
           qttools
           qtwayland
         ];
